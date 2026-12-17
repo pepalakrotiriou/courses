@@ -38,4 +38,187 @@
 
         .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
         .card { background: #f8fafc; border: 1px solid var(--border); padding: 1.5rem; border-radius: 16px; display: flex; flex-direction: column; justify-content: space-between; }
-        .card-
+        .card-title { font-size: 1.25rem; font-weight: 800; color: var(--primary); margin-bottom: 0.5rem; }
+        .card-desc { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem; }
+        
+        .btn-action { display: inline-block; background: var(--primary); color: white; padding: 0.6rem 1.2rem; border-radius: 10px; font-weight: 700; text-decoration: none; text-align: center; }
+        
+        .canva-steps { background: #fdf4ff; border-left: 5px solid var(--accent); padding: 1.5rem; border-radius: 12px; margin-top: 1rem; }
+        .canva-steps ol { margin-left: 1.5rem; margin-top: 0.5rem; }
+        .canva-steps li { margin-bottom: 0.5rem; font-weight: 600; }
+
+        .xmas-box { background: linear-gradient(135deg, #fef2f2, #ecfdf5); border: 2px dashed #dc2626; padding: 1.75rem; border-radius: 16px; margin-top: 2rem; }
+        .xmas-box h3 { color: #b91c1c; font-family: 'Outfit', sans-serif; font-size: 1.5rem; margin-bottom: 0.75rem; }
+        .xmas-box ol, .xmas-box ul { margin-left: 1.5rem; margin-top: 0.5rem; margin-bottom: 1rem; }
+        .xmas-box li { margin-bottom: 0.45rem; }
+        .xmas-btn { display: inline-block; background: #15803d; color: white; padding: 0.8rem 1.6rem; border-radius: 12px; font-weight: 800; text-decoration: none; margin-top: 0.5rem; transition: background 0.2s; }
+        .xmas-btn:hover { background: #166534; }
+
+        footer { text-align: center; padding: 2rem; color: var(--text-muted); font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="back-link">&larr; Αρχική</a>
+            <div class="nav-links">
+                <a href="#folders" class="nav-btn">📁 Φάκελοι</a>
+                <a href="#html" class="nav-btn">🌐 HTML</a>
+                <a href="#canva" class="nav-btn">🎨 Canva</a>
+                <a href="#saferinternet" class="nav-btn">🛡️ SaferInternet</a>
+                <a href="#appinventor" class="nav-btn">📱 App Inventor & AI</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Α' Λυκείου — Ύλη & Παρουσιάσεις</h1>
+        
+        <!-- Padlet Box -->
+        <div class="padlet-box">
+            <h2>📌 Παράδοση Εργασιών Μαθητών</h2>
+            <p>Ανεβάστε τις εργασίες σας (HTML, Canva κολάζ, projects) στο Padlet του τμήματος:</p>
+            <a href="https://padlet.com/alinalion24/padlet-s02523ik79zl4lxiyw87" target="_blank" class="padlet-btn">Μετάβαση στο Padlet Εργασιών &rarr;</a>
+        </div>
+
+        <!-- 1. Φάκελοι -->
+        <div id="folders" class="section">
+            <h2 class="section-header">📁 1. Διαχείριση Φακέλων (Directories)</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div>
+                        <h3 class="card-title">Δομή Φακέλων Windows</h3>
+                        <p class="card-desc">Οργάνωση αρχείων, διαδρομές (paths) και οδηγίες δημιουργίας φακέλων 2026-2027 & τμήματος.</p>
+                    </div>
+                    <a href="windows_folders_pepal.html" target="_blank" class="btn-action">Προβολή Slide Deck</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. HTML -->
+        <div id="html" class="section">
+            <h2 class="section-header">🌐 2. Εισαγωγή στην HTML & Web Design</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div>
+                        <h3 class="card-title">HTML Βασικές Έννοιες & Μορφοποίηση</h3>
+                        <p class="card-text">Ετικέτες μορφοποίησης: έντονα, πλάγια, υπογράμμιση, χρώματα, στοίχιση.</p>
+                    </div>
+                    <a href="html_basics_pepal.html" target="_blank" class="btn-action">Προβολή Slide Deck</a>
+                </div>
+                <div class="card">
+                    <div>
+                        <h3 class="card-title">HTML Media, Links & Project 1940</h3>
+                        <p class="card-text">Headings, br, hr, εικόνες, συνδέσμοι URL, YouTube embed & οδηγίες εργασίας.</p>
+                    </div>
+                    <a href="html_basics_and_project_1940.html" target="_blank" class="btn-action">Προβολή Slide Deck</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Canva -->
+        <div id="canva" class="section">
+            <h2 class="section-header">🎨 3. Δημιουργία Γραφικών με το Canva</h2>
+            <p>Επισκεφθείτε την πλατφόρμα: <a href="https://www.canva.com" target="_blank" style="color: var(--accent); font-weight: 800;">www.canva.com</a></p>
+            
+            <div class="canva-steps">
+                <h3>📝 Βασικές Οδηγίες Χρήσης Canva:</h3>
+                <ol>
+                    <li><strong>Σύνδεση:</strong> Πατάμε <em>"Σύνδεση / Sign in"</em> και επιλέγουμε <strong>"Συνέχεια με Google"</strong> με τον σχολικό ή προσωπικό μας λογαριασμό.</li>
+                    <li><strong>Αναζήτηση Templates:</strong> Στην αρχική σελίδα, στο πλαίσιο αναζήτησης, γράφουμε <em>"Photo Collage"</em> ή <em>"Αφίσα"</em> για να βρούμε έτοιμα θέματα.</li>
+                    <li><strong>Προσθήκη Στοιχείων (Elements):</strong> Από το αριστερό μενού επιλέγουμε <strong>"Elements"</strong> για να βρούμε σχήματα, αυτοκόλλητα, γραμμές και πλαίσια φωτογραφιών.</li>
+                    <li><strong>Επεξεργασία & Κείμενο:</strong> Επιλέγουμε <strong>"Text"</strong> -&gt; <em>"Add a text box"</em> για να προσθέσουμε τίτλους. Αλλάζουμε χρώματα, γραμματοσειρές και μεγέθη.</li>
+                </ol>
+            </div>
+
+            <!-- Εργασία: Χριστουγεννιάτικη Κάρτα -->
+            <div class="xmas-box">
+                <h3>🎄 Εργασία: Φτιάξε τη δική σου Χριστουγεννιάτικη Κάρτα!</h3>
+                <p>Δημιουργήστε στο <strong>Canva</strong> μια πρωτότυπη, δημιουργική χριστουγεννιάτικη κάρτα με ευχές για τις γιορτές και μοιραστείτε τη στον κοινό μας πίνακα Padlet!</p>
+                
+                <ol>
+                    <li><strong>Επιλογή Προτύπου:</strong> Στην αναζήτηση του Canva γράψτε <em>"Christmas Card"</em> ή <em>"Χριστουγεννιάτικη κάρτα"</em> (προτιμήστε δωρεάν πρότυπα χωρίς το εικονίδιο της κορώνας 👑).</li>
+                    <li><strong>Εξατομίκευση:</strong>
+                        <ul>
+                            <li>Προσθέστε μια ζεστή ευχή στα Ελληνικά (π.χ. <em>«Καλά Χριστούγεννα &amp; Ευτυχισμένο το 2027!»</em>).</li>
+                            <li>Αλλάξτε χρώματα, γραμματοσειρά και προσθέστε χριστουγεννιάτικα στοιχεία από τα <strong>Elements</strong> (έλατα, αστέρια, νιφάδες, λαμπάκια).</li>
+                            <li>Γράψτε κάπου διακριτικά το <strong>όνομά σας</strong> και το <strong>τμήμα σας</strong>.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Αποθήκευση (Download):</strong> Πατήστε <strong>Share (Κοινή χρήση) &rarr; Download (Λήψη)</strong> και επιλέξτε μορφή αρχείου <strong>PNG</strong> ή <strong>JPG</strong>.</li>
+                    <li><strong>Ανέβασμα στο Padlet:</strong> Πατήστε το παρακάτω κουμπί, κάντε κλικ στο <strong>«+»</strong> κάτω δεξιά, γράψτε το <strong>Ονοματεπώνυμο και το Τμήμα σας</strong> στον τίτλο και επισυνάψτε την εικόνα της κάρτας σας!</li>
+                </ol>
+
+                <div style="text-align: center;">
+                    <a href="https://padlet.com/alinalionoudaki/padlet-s026grh5cf5cnfcvj7bl" target="_blank" class="xmas-btn">🎁 Ανέβασμα Κάρτας στο Padlet &rarr;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. SaferInternet4Kids -->
+        <div id="saferinternet" class="section">
+            <h2 class="section-header">🛡️ 4. Ασφάλεια στο Διαδίκτυο & Διαγωνισμός 2027</h2>
+            
+            <div style="background: #e0f2fe; border-left: 5px solid #0284c7; padding: 1.5rem; border-radius: 12px; margin-bottom: 2rem;">
+                <h3>🏆 Πανελλήνιος Μαθητικός Διαγωνισμός Safer Internet Day 2027</h3>
+                <p>Μάθετε περισσότερα και δηλώστε συμμετοχή στον επίσημο σύνδεσμο:</p>
+                <a href="https://saferinternet4kids.gr/sid/sid_2027/panhellenic-student-competition-for-safer-internet-day-2027/" target="_blank" class="btn-action" style="background: #0284c7; margin-top: 0.5rem;">Πληροφορίες Διαγωνισμού &rarr;</a>
+            </div>
+
+            <h3 style="margin-bottom: 1rem;">📚 Παρουσιάσεις Ασφάλειας & Κοινωνικών Δικτύων:</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <h4 class="card-title">Cyberbullying & Εκφοβισμός</h4>
+                    <a href="https://saferinternet4kids.gr/parousiaseis/cyberbullying-7/" target="_blank" class="btn-action">Προβολή</a>
+                </div>
+                <div class="card">
+                    <h4 class="card-title">Η Δύναμη της Εικόνας</h4>
+                    <a href="https://saferinternet4kids.gr/parousiaseis/powerofimage_teens/" target="_blank" class="btn-action">Προβολή</a>
+                </div>
+                <div class="card">
+                    <h4 class="card-title">Digital Marketing & Έφηβοι</h4>
+                    <a href="https://saferinternet4kids.gr/parousiaseis/digital_marketing_t/" target="_blank" class="btn-action">Προβολή</a>
+                </div>
+                <div class="card">
+                    <h4 class="card-title">Επικίνδυνες Προκλήσεις (Challenges)</h4>
+                    <a href="https://saferinternet4kids.gr/parousiaseis/parousiasi_epikindines_proklhseis/" target="_blank" class="btn-action">Προβολή</a>
+                </div>
+                <div class="card">
+                    <h4 class="card-title">Πρότυπα στα Κοινωνικά Δίκτυα</h4>
+                    <a href="https://saferinternet4kids.gr/parousiaseis/paroysiasi_protipa_koinonika_diktia/" target="_blank" class="btn-action">Προβολή</a>
+                </div>
+                <div class="card">
+                    <h4 class="card-title">Online Gaming & Ασφάλεια</h4>
+                    <a href="https://saferinternet4kids.gr/parousiaseis/parousiasi_online_gaming/" target="_blank" class="btn-action">Προβολή</a>
+                </div>
+                <div class="card">
+                    <h4 class="card-title">Ασφάλεια στα Social Media</h4>
+                    <a href="https://saferinternet4kids.gr/parousiaseis/parousiasi_asfaleia_sta_koinonika_diktiia/" target="_blank" class="btn-action">Προβολή</a>
+                </div>
+                <div class="card">
+                    <h4 class="card-title">Hate Speech (Ρητορική Μίσους)</h4>
+                    <a href="https://saferinternet4kids.gr/parousiaseis/hate-speech-2/" target="_blank" class="btn-action">Προβολή</a>
+                </div>
+                <div class="card">
+                    <h4 class="card-title">Τεχνητή Νοημοσύνη (SID AI)</h4>
+                    <a href="https://saferinternet4kids.gr/parousiaseis/sid_2024_ai/" target="_blank" class="btn-action">Προβολή</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. App Inventor & AI -->
+        <div id="appinventor" class="section">
+            <h2 class="section-header">📱 5. App Inventor & Τεχνητή Νοημοσύνη</h2>
+            <p>Εδώ θα προσθεθεί το επιπλέον υλικό για τον προγραμματισμό εφαρμογών Android και τα εργαλεία AI.</p>
+            <!-- Χώρος για μελλοντικό υλικό -->
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 ΠΕΠΑΛ Ακρωτηρίου — Α' Λυκείου</p>
+    </footer>
+
+</body>
+</html>
