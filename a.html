@@ -14,6 +14,8 @@
             --safe-bg: #ecfdf5;
             --ai-primary: #6d28d9;
             --ai-hover: #5b21b6;
+            --xmas-primary: #b91c1c;
+            --xmas-green: #15803d;
             --bg-color: #f8fafc;
             --card-bg: #ffffff;
             --text-main: #0f172a;
@@ -101,6 +103,11 @@
             gap: 0.5rem;
         }
 
+        .section-heading.xmas-heading {
+            color: var(--xmas-primary);
+            margin-top: 3.5rem;
+        }
+
         .section-heading.safe-heading {
             color: var(--safe-primary);
             margin-top: 3.5rem;
@@ -109,6 +116,106 @@
         .section-heading.ai-heading {
             color: var(--ai-primary);
             margin-top: 3.5rem;
+        }
+
+        /* Ειδικό Banner Χριστουγεννιάτικης Κάρτας */
+        .xmas-banner {
+            background: linear-gradient(135deg, #fef2f2 0%, #ecfdf5 100%);
+            border: 2px dashed #dc2626;
+            border-radius: 16px;
+            padding: 1.75rem;
+            margin-bottom: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem;
+            box-shadow: 0 4px 10px rgba(185, 28, 28, 0.08);
+        }
+
+        .xmas-info {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .xmas-tag {
+            display: inline-block;
+            background-color: var(--xmas-primary);
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            margin-bottom: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .xmas-info h3 {
+            font-size: 1.4rem;
+            color: #7f1d1d;
+            margin-bottom: 0.5rem;
+        }
+
+        .xmas-info p {
+            color: #1e293b;
+            font-size: 0.98rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .xmas-info ol {
+            margin-left: 1.4rem;
+            color: #1e293b;
+            font-size: 0.95rem;
+        }
+
+        .xmas-info li {
+            margin-bottom: 0.4rem;
+        }
+
+        .xmas-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            min-width: 260px;
+        }
+
+        .btn-canva {
+            display: block;
+            background: linear-gradient(135deg, #b91c1c, #dc2626);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 0.85rem 1.3rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(185, 28, 28, 0.25);
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        .btn-canva:hover {
+            transform: translateY(-2px);
+            opacity: 0.95;
+        }
+
+        .btn-xmas-padlet {
+            display: block;
+            background: linear-gradient(135deg, #15803d, #16a34a);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 0.85rem 1.3rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(21, 128, 61, 0.25);
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        .btn-xmas-padlet:hover {
+            transform: translateY(-2px);
+            opacity: 0.95;
         }
 
         /* Ειδικό Banner Διαγωνισμού SaferInternet4Kids & Padlet */
@@ -480,6 +587,26 @@
 
         </div>
 
+        <!-- Νέα Ενότητα: Χριστουγεννιάτικη Κάρτα στο Canva -->
+        <h2 class="section-heading xmas-heading">🎄 Χριστουγεννιάτικη Δραστηριότητα (Canva & Padlet)</h2>
+        <div class="xmas-banner">
+            <div class="xmas-info">
+                <span class="xmas-tag">🎁 Εορταστικό Project</span>
+                <h3>Φτιάξε τη δική σου Χριστουγεννιάτικη Κάρτα στο Canva!</h3>
+                <p>Δημιουργήστε μια πρωτότυπη, δημιουργική χριστουγεννιάτικη κάρτα με ευχές για τις γιορτές και μοιραστείτε τη στον κοινό μας πίνακα Padlet:</p>
+                <ol>
+                    <li><strong>Επιλογή Προτύπου:</strong> Στην αναζήτηση του Canva γράψτε <em>«Christmas Card»</em> ή <em>«Χριστουγεννιάτικη κάρτα»</em> (επιλέξτε δωρεάν πρότυπο χωρίς το εικονίδιο της κορώνας 👑).</li>
+                    <li><strong>Εξατομίκευση:</strong> Προσθέστε μια ευχή στα Ελληνικά (π.χ. <em>«Καλά Χριστούγεννα &amp; Ευτυχισμένο το 2027!»</em>), χριστουγεννιάτικα στοιχεία από τα <strong>Elements</strong> και γράψτε διακριτικά το <strong>όνομα και το τμήμα σας</strong>.</li>
+                    <li><strong>Λήψη (Download):</strong> Πατήστε <strong>Share &rarr; Download</strong> και αποθηκεύστε την κάρτα ως <strong>PNG</strong> ή <strong>JPG</strong>.</li>
+                    <li><strong>Ανέβασμα στο Padlet:</strong> Πατήστε το πράσινο κουμπί, κάντε κλικ στο <strong>«+»</strong> κάτω δεξιά, γράψτε <strong>Ονοματεπώνυμο &amp; Τμήμα</strong> στον τίτλο και επισυνάψτε την εικόνα σας!</li>
+                </ol>
+            </div>
+            <div class="xmas-actions">
+                <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer" class="btn-canva">🎨 Άνοιγμα Canva</a>
+                <a href="https://padlet.com/alinalionoudaki/padlet-s026grh5cf5cnfcvj7bl" target="_blank" rel="noopener noreferrer" class="btn-xmas-padlet">📌 Ανέβασμα Κάρτας στο Padlet</a>
+            </div>
+        </div>
+
         <!-- Ενότητα 2: Ασφάλεια στο Διαδίκτυο (SaferInternet4Kids) & Διαγωνισμός -->
         <h2 class="section-heading safe-heading">🛡️ Ασφάλεια στο Διαδίκτυο (SaferInternet4Kids) & Διαγωνισμός</h2>
 
@@ -494,7 +621,6 @@
             </div>
             <div class="contest-actions">
                 <a href="https://saferinternet4kids.gr/sid/sid_2027/panhellenic-student-competition-for-safer-internet-day-2027/" target="_blank" class="btn-contest">🌐 Σελίδα Διαγωνισμού SID 2027</a>
-                <!-- Αντικατάστησε το href με το ακριβές URL του δικού σου Padlet -->
                 <a href="https://padlet.com/alinalion24/s02523ik79zl4lxiyw87" target="_blank" class="btn-padlet">📌 Ανέβασμα Εργασιών στο Padlet</a>
             </div>
         </div>
